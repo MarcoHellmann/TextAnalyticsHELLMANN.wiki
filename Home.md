@@ -1,4 +1,4 @@
-This project works on natural language processing (NLP) in particular on the example of the SemEval Task 10B ["Sentiment Analysis in Twitter](http://alt.qcri.org/semeval2015/task10/) by using DKPro (UIMA-Framework).
+This project works on natural language processing (NLP) in particular on the example of the SemEval Task 10B ["Sentiment Analysis in Twitter"](http://alt.qcri.org/semeval2015/task10/) by using DKPro (UIMA-Framework).
 ***
 ##### Task "Message Polarity Classification":  
 * classify whether a tweet is of positive, negative, or neutral sentiment 
