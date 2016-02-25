@@ -5,7 +5,7 @@ This project works on natural language processing (NLP) in particular on the exa
 * tweets conveying both a positive and negative sentiment, choose whichever is the stronger sentiment   
 (refer to SemEval 2015)
 
-##### Idea "Element Detection":  
+##### Idea [["Element Detection"]]:  
 * count positive and negative elements in a tweet  
 * elements represent positive or negative connoted _words_ and _emoticons_
 
