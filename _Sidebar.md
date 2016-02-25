@@ -1,2 +1,2 @@
-1. [[Home]]
-2. [["Element Detection"]] 
+# [[Home]]
+## [["Element Detection"]] 
