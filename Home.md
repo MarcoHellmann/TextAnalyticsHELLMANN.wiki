@@ -11,6 +11,6 @@ This project works on natural language processing (NLP) in particular on the exa
 
 ###### Baseline "Choose One": 
 * choose the most commonly appearing sentiment
-* sentiment must be positive or negative because of the official scoring
+* (sentiment must be positive or negative because of the official scoring)
 
 
