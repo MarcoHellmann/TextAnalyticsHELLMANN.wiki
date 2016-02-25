@@ -9,7 +9,7 @@ This project works on natural language processing (NLP) in particular on the exa
 * count positive and negative elements in a tweet  
 * elements represent positive or negative connoted _words_ and _emoticons_
 
-###### Baseline: 
+###### Baseline "Choose One": 
 * choose the most commonly appearing sentiment
 * sentiment must be positive or negative because of the official scoring
 
