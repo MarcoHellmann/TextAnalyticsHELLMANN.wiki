@@ -1,1 +1,1 @@
-Projekt "Element Detection"
+The idea of this pipeline is to search for positive and negative connoted elements in the given twitter message 
