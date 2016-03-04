@@ -1,3 +1,5 @@
 # [[Home]]
-## [["Element Detection"]] 
+## [["Element Detection"]]
+### [[details]] 
+### [[additional ideas]]  
 ## [["Baseline"]]  
