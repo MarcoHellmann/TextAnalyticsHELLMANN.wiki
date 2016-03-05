@@ -8,14 +8,20 @@ The idea of this pipeline is to search for positive and negative connoted elemen
   * the source of the textfile is given as input parameter so both can be changed
     * the parameter is not mandatory
     * the dafault value is src/main/resources/tweets/tweets.txt
-  * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_
+    * the default data containing 11338 Tweets is official but differently formated and given in the project files  
+  * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_  
+
 * Tokenizer: (_ArktweetTokenizer_ from tu-darmstadt arktools)
   * splitts the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
+
 * Emoticon Detection: (specially created) 
-  * compares every token of a document (Tweet) with an dictionary of positive and negative emoticons
-  * this dictionary is handmade refering to wikipedia
-https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons 
+  * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative emoticons
+  * this dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
+  * the source of the dictionary is given as input parameter so both can be changed
+    * the parameter is not mandatory
+    * the dafault value is src/main/resources/emos/emoticons.txt
+
 * Word Detection:
 * SentiElementsEvaluator:
 * Printer:
