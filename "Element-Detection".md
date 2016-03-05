@@ -7,6 +7,11 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
 **NewAnnotationPipeline:** 
 * Reader: (specially created) 
   * reads "Tweets"  from textfile (.txt) into seperated documents
+  * sets all needed annotation types to default
+    * sets the goldsentiment to the given value from input textfile (String)
+    * sets the detected sentiment to "" (String)
+    * sets a list of detected positive and negative elemets to "" (String)
+    * sets the number of detected positive and negative elemets to 0 (int)
   * the source of the textfile is given as input parameter so both can be changed
     * the parameter is not mandatory
     * the dafault value is src/main/resources/tweets/tweets.txt
@@ -19,6 +24,7 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
 
 * Emoticon Detection: (specially created) 
   * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative emoticons
+  * counts the number of detected positive and negative elements 
   * this dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
   * the source of the dictionary is given as input parameter so both can be changed
     * the parameter is not mandatory
