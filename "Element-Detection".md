@@ -4,14 +4,16 @@ The default data in this project come from the official SemEval-2015 task 10 whi
 ***
 NewAnnotationPipeline: 
 * Reader:
-  * reads > Tweets from textfile (.txt) into seperated documents
-  * 
+  * reads "Tweets"  from textfile (.txt) into seperated documents
+  * the source of the textfile is given as input parameter and can be changed
+  * the file must be correctly formated: _<ID><TAB><GoldSentiment><TAB><DocumentText(Tweet)>_
 * Tokenizer:
 * Emoticons:
 * DictCompare:
 * SentiElementsEvaluator:
 * Printer:
-* PipelineEvaluator: 
+* PipelineEvaluator:
+ 
 ***
 Output:
 consol gives the status of the programm and the scoring 
