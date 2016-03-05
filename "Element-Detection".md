@@ -53,14 +53,20 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
     * if number of positive elements == number of negative elements it annotates neutral as detected sentiment
    
 * _**Printer:**_ (specially created)
-  * prints the results of the Word Detection and the Emoticon Detection in a textfile (.txt)
+  * prints the results of the Word Detection, the Emoticon Detection and its evaluation in a textfile (.txt)
     * gives out the ID and the coverd document text
     * gives out the number of detected negative elements and a list of these
     * gives out the number of detected positive elements and a list of these
     * gives out the goldsentiment and the detetcted sentiment
+  * the outputfile can be found at _src/main/resources/output/outputElementDetection.txt_ 
 
 * _**PipelineEvaluator:**_
- 
+  * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring
+  * the evaluation is given in the console
+    * given are the scores for the positive/negative [recall](https://en.wikipedia.org/wiki/Precision_and_recall#Recall) and [precision](https://en.wikipedia.org/wiki/Precision_and_recall#Precision)
+    * given are also the [F1 measures](https://en.wikipedia.org/wiki/Precision_and_recall#F-measure)
+    * finaly the official score is given
 ***
 **Output:**
-consol gives the status of the programm and the scoring 
+* the consol gives the status of the programm and the scoring
+* the printed textfile gives detailed information on every processed document (Tweet)
