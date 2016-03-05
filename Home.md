@@ -6,14 +6,13 @@ This project works on natural language processing (NLP) in particular on the exa
 (refer to SemEval 2015)
 
 ##### Idea [["Element Detection"]]:
-performed by _NewAnnotationPipeline_  
 * count positive and negative elements in a tweet  
 * elements represent positive or negative connoted _words_ and _emoticons_
+* performed by _NewAnnotationPipeline_
 
 ##### Baseline [["Choose One"]]:
-performed by _AnnotationPipeline_ 
 * choose the most commonly appearing sentiment
 * (sentiment must be positive or negative because of the official scoring)
-
+* performed by _AnnotationPipeline_ 
 
 
