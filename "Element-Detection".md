@@ -1,6 +1,8 @@
 The idea of this pipeline is to search for positive and negative connoted elements in the given twitter message. If a tweet has more negative elements than positive it is detected as negative and vice versa. If there is the same number of positive and negative elements it is detected as neutral. In this particular idea elements are not distinguished by any valence so all elements are considered equally.
 
 The "Element Detection" is executed by the NewAnnotationPipeline
+
+The section is followed by detailed descriptions of the pipeline structure. Specified are the funktion of each module and also the expected input values.
 ***
 **NewAnnotationPipeline:** 
 * Reader: (specially created) 
@@ -21,6 +23,9 @@ The "Element Detection" is executed by the NewAnnotationPipeline
   * the source of the dictionary is given as input parameter so both can be changed
     * the parameter is not mandatory
     * the dafault value is src/main/resources/emos/emoticons.txt
+    * the file is given in the project folder an contains 41 positive connoted and 37 negative connoted elements
+ * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
+
 
 * Word Detection:
 * SentiElementsEvaluator:
