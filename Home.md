@@ -13,6 +13,12 @@ This project works on natural language processing (NLP) in particular on the exa
 ##### Baseline [["Choose One"]]:
 * choose the most commonly appearing sentiment
 * (sentiment must be positive or negative because of the official scoring)
-* performed by _AnnotationPipeline_ 
+* performed by _AnnotationPipeline_
+
+
+***
+used data:
+The default data in this project come from the official SemEval-2015 task 10 which are the same as for SemEval-2013 task 2. It contains 11338 Tweets with 4215 manually assigned as positive, 1798 as negative and 5325 as neutral   
+
 
 
