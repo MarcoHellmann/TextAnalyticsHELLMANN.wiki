@@ -13,7 +13,9 @@ The idea of this pipeline is to search for positive and negative connoted elemen
   * splitts the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 * Emoticon Detection: (specially created) 
-  * compares every token of a document (Tweet) 
+  * compares every token of a document (Tweet) with an dictionary of positive and negative emoticons
+  * this dictionary is handmade refering to wikipedia
+https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons 
 * Word Detection:
 * SentiElementsEvaluator:
 * Printer:
