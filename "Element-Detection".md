@@ -5,7 +5,7 @@ The "Element Detection" is executed by the NewAnnotationPipeline
 The section is followed by detailed descriptions of the pipeline structure. Specified are the funktion of each module and also the expected input values.
 ***
 **NewAnnotationPipeline:** 
-* Reader: (specially created) 
+* _**Reader:**_ (specially created)
   * reads "Tweets"  from textfile (.txt) into seperated documents
   * sets all needed annotation types to default
     * sets the goldsentiment to the given value from input textfile (String)
@@ -18,13 +18,14 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
     * the default data containing 11338 Tweets is official but differently formated and given in the project files  
   * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_  
 
-* Tokenizer: (_ArktweetTokenizer_ from tu-darmstadt arktools)
+* _**Tokenizer:**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
   * splitts the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 
-* Emoticon Detection: (specially created) 
-  * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative emoticons
-  * counts the number of detected positive and negative elements 
+* _**Emoticon Detection:**_ (specially created) 
+  * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted emoticons
+  * counts and annotates the number of detected positive and negative elements
+  * annotates the detected elemets so they can be read out 
   * this dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
   * the source of the dictionary is given as input parameter so both can be changed
     * the parameter is not mandatory
@@ -33,7 +34,17 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
  * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
 
-* Word Detection:
+* _**Word Detection:**_ (specially created)
+  * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted words
+    * counts and annotates the number of detected positive and negative elements
+    * annotates the detected elemets so they can be read out 
+    * this dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
+  * the source of the dictionary is given as input parameter so both can be changed
+    * the parameter is not mandatory
+    * the dafault value is src/main/resources/emos/emoticons.txt
+    * the file is given in the project folder an contains 41 positive connoted and 37 negative connoted elements
+ * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
+
 * SentiElementsEvaluator:
 * Printer:
 * PipelineEvaluator:
