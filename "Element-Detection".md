@@ -3,11 +3,13 @@ The idea of this pipeline is to search for positive and negative connoted elemen
 The default data in this project come from the official SemEval-2015 task 10 which are the same as for SemEval-2013 task 2.  
 ***
 NewAnnotationPipeline: 
-* Reader:
+* Reader: (specially created) 
   * reads "Tweets"  from textfile (.txt) into seperated documents
   * the source of the textfile is given as input parameter and can be changed
-  * the file must be correctly formated: _<ID><TAB><GoldSentiment><TAB><DocumentText(Tweet)>_
-* Tokenizer:
+  * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_
+* Tokenizer: (_ArktweetTokenizer_ from tudarmstadt arktools)
+  * splitts the document into tokens
+  * detects emoticons like :-) or :( as seperated tokens
 * Emoticons:
 * DictCompare:
 * SentiElementsEvaluator:
