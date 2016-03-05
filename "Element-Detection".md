@@ -44,7 +44,7 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
       * the first parameter gives the negative dictionary 
       * the second parameter gives the positive dictionary
     * the dafault values are _src/main/resources/dict/negative.txt_ and _.../dict/positive.txt_
- * the file is not formated: every element needs to be in a seperate line  
+ * the file is not much formated: every element needs to be in a seperate line  
 
 * _**Detection Evaluator:**_ (specially created)
   * checks the number of positive and negative detected elements
@@ -52,9 +52,15 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
     * if number of positive elements > number of negative elements it annotates positve as detected sentiment
     * if number of positive elements == number of negative elements it annotates neutral as detected sentiment
    
-* Printer:
-* PipelineEvaluator:
+* _**Printer:**_ (specially created)
+  * prints the results of the Word Detection and the Emoticon Detection in a textfile (.txt)
+    * gives out the ID and the coverd document text
+    * gives out the number of detected negative elements and a list of these
+    * gives out the number of detected positive elements and a list of these
+    * gives out the goldsentiment and the detetcted sentiment
+
+* _**PipelineEvaluator:**_
  
 ***
-Output:
+**Output:**
 consol gives the status of the programm and the scoring 
