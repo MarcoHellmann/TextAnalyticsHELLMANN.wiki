@@ -2,7 +2,7 @@ The idea of this pipeline is to search for positive and negative connoted elemen
 
 The **"Element Detection"** is executed by the **NewAnnotationPipeline**.
 
-The folloring section gives a short descriptions of the pipeline structure. For detailled information like the funktion of each module, expected input values look at the [[details]] section .
+The following section gives a short overview of the pipeline structure. For detailled information like the funktion of each module, expected input values etc. look at the [[details]] section. Furthermore there are some [[ideas]] of improving the "Element Detection" which could not be implemented yet. 
 ***
 **NewAnnotationPipeline:** 
 * _**Reader:**_ (specially created)
