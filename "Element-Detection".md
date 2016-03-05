@@ -12,8 +12,9 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
     * sets the detected sentiment to "" (String)
     * sets a list of detected positive and negative elemets to "" (String)
     * sets the number of detected positive and negative elemets to 0 (int)
-  * the tweets are   
-    * the default data containing 11338 Tweets is official but differently formated and given in the project files
+  * used data come from the official SemEval-2015 task 10 which uses the same data as for SemEval-2013 task 2. 
+    * it contains 11338 Tweets with 4215 manually assigned as positive, 1798 as negative and 5325 as neutral sentiment     
+    * the default data is the official but differently formated and given in the project files
     * the source of the textfile is given as input parameter so both can be changed (the parameter is not mandatory)
     * the dafault value is _src/main/resources/tweets/tweets.txt_
       
