@@ -12,10 +12,11 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
     * sets the detected sentiment to "" (String)
     * sets a list of detected positive and negative elemets to "" (String)
     * sets the number of detected positive and negative elemets to 0 (int)
-  * the source of the textfile is given as input parameter so both can be changed
-    * the parameter is not mandatory
-    * the dafault value is src/main/resources/tweets/tweets.txt
-    * the default data containing 11338 Tweets is official but differently formated and given in the project files  
+  * the tweets are   
+    * the default data containing 11338 Tweets is official but differently formated and given in the project files
+    * the source of the textfile is given as input parameter so both can be changed (the parameter is not mandatory)
+    * the dafault value is _src/main/resources/tweets/tweets.txt_
+      
   * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_  
 
 * _**Tokenizer:**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
@@ -26,19 +27,17 @@ The section is followed by detailed descriptions of the pipeline structure. Spec
   * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted emoticons
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
-  * this dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
-  * the source of the dictionary is given as input parameter so both can be changed
-    * the parameter is not mandatory
-    * the dafault value is src/main/resources/emos/emoticons.txt
+  * this used dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
     * the file is given in the project folder an contains 41 positive connoted and 37 negative connoted elements
- * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
-
+    * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
+    * the dafault value is _src/main/resources/emos/emoticons.txt_
+    * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
 * _**Word Detection:**_ (specially created)
-  * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted words
+  * compares every token of a document (Tweet) twice. Once with an dictionary textfile (.txt) of positive and once another dictionary textfile of negative connoted words
     * counts and annotates the number of detected positive and negative elements
     * annotates the detected elemets so they can be read out 
-    * this dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
+    * this dictionary is a combination of existing dictionaries ([AFINN](http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010), [NRC](http://saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm),  
   * the source of the dictionary is given as input parameter so both can be changed
     * the parameter is not mandatory
     * the dafault value is src/main/resources/emos/emoticons.txt
