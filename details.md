@@ -2,7 +2,8 @@ The following page gives an detailled view on "Element Detection" which trys to 
 
 ***
 **NewAnnotationPipeline:** 
-* _**Reader:**_ (specially created)
+
+1.  _**Reader:**_ (specially created)
   * reads "Tweets"  from textfile (.txt) into seperated documents  
   * sets all needed annotation types to default
     * sets the goldsentiment to the given value from input textfile (String)
@@ -16,11 +17,11 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the dafault value is _src/main/resources/tweets/tweets.txt_  
   * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_  
 
-* _**Tokenizer:**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
+2.  _**Tokenizer:**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
   * splitts the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 
-* _**Emoticon Detection:**_ (specially created) 
+3.  _**Emoticon Detection:**_ (specially created) 
   * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted emoticons
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
@@ -30,7 +31,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the dafault value is _src/main/resources/emos/emoticons.txt_
     * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
-* _**Word Detection:**_ (specially created)
+4.  _**Word Detection:**_ (specially created)
   * compares every token of a document (Tweet) twice. Once with an dictionary textfile (.txt) of positive and once another dictionary textfile of negative connoted words
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
@@ -43,13 +44,13 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the dafault values are _src/main/resources/dict/negative.txt_ and _.../dict/positive.txt_
  * the file is not much formated: every element needs to be in a seperate line  
 
-* _**Detection Evaluator:**_ (specially created)
+5.  _**Detection Evaluator:**_ (specially created)
   * checks the number of positive and negative detected elements
     * if number of positive elements < number of negative elements it annotates negative as detected sentiment
     * if number of positive elements > number of negative elements it annotates positve as detected sentiment
     * if number of positive elements == number of negative elements it annotates neutral as detected sentiment
    
-* _**Printer:**_ (specially created)
+6.  _**Printer:**_ (specially created)
   * prints the results of the Word Detection, the Emoticon Detection and its evaluation in a textfile (.txt)
     * gives out the ID and the coverd document text
     * gives out the number of detected negative elements and a list of these
@@ -57,7 +58,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * gives out the goldsentiment and the detetcted sentiment
   * the outputfile can be found at _src/main/resources/output/outputElementDetection.txt_ 
 
-* _**PipelineEvaluator:**_
+7.  _**PipelineEvaluator:**_ (specially created)
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring
   * the evaluation is given in the console
     * given are the scores for the positive/negative [recall](https://en.wikipedia.org/wiki/Precision_and_recall#Recall) and [precision](https://en.wikipedia.org/wiki/Precision_and_recall#Precision)
