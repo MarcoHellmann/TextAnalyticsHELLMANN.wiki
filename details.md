@@ -40,7 +40,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
   * this used dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
     * the file is given in the project folder and contains 41 positive connoted and 37 negative connoted elements
     * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
-    * the dafault value is _src/main/resources/emos/emoticons.txt_
+    * the dafault value is `src/main/resources/emos/emoticons.txt`
     * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
 4.  _**[Word Detection:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/DictCompare.java)**_ (specially created)
@@ -53,7 +53,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
       * the first parameter gives the negative dictionary 
       * the second parameter gives the positive dictionary
-    * the dafault values are _src/main/resources/dict/negative.txt_ and _.../dict/positive.txt_
+    * the dafault values are `src/main/resources/dict/negative.txt` and `.../dict/positive.txt`
  * the file is not much formated: every element needs to be in a seperate line  
 
 5.  _**[Detection Evaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/SentiElementsEvaluator.java)**_ (specially created)
@@ -68,7 +68,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * gives out the number of detected negative elements and a list of these
     * gives out the number of detected positive elements and a list of these
     * gives out the goldsentiment and the detetcted sentiment
-  * the outputfile can be found at _src/main/resources/output/outputElementDetection.txt_ 
+  * the outputfile can be found at `src/main/resources/output/outputElementDetection.txt` 
 
 7.  _**[PipelineEvaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/PipelineEvaluator.java)**_ (specially created)
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring
