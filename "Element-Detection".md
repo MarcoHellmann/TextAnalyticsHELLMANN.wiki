@@ -1,6 +1,6 @@
 The idea of this pipeline is to search for positive and negative connoted elements in the given twitter message. If a tweet has more negative elements than positive it is detected as negative and vice versa. If there is the same number of positive and negative elements it is detected as neutral. In this particular idea elements are not distinguished by any valence so all elements are considered equally.
 
-The **"Element Detection"** is executed by the **NewAnnotationPipeline**.
+The **"Element Detection"** is executed by the **NewAnnotationPipeline** found at `../src/main/java/de.unidue.langtech.teaching.pp.pipelines`.
 
 The following section gives a short overview of the pipeline structure. For detailled information like the funktion of each module, expected input values etc. look at the [[details]] section. Furthermore there are some [[additional ideas]] of improving the "Element Detection" which could not be implemented yet. 
 ***
