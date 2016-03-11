@@ -13,8 +13,8 @@ The following section gives a short overview of the pipeline structure. In consi
 
 2. _**Baseline:**_
   * ascribe each document (Tweet) the same sentiment
-  * the sentiment to ascribe can be defined by the input parameter
-    * so there are more positive than positive Tweets the dafault value is negative 
+  * the sentiment to ascribe can be defined by the input parameter (not mandatory)
+    * so there are more positive than negative Tweets the dafault value is positive 
 
 3.  _**PipelineEvaluator:**_
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring   
