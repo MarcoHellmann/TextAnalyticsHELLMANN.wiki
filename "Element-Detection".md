@@ -15,13 +15,13 @@ The following section gives a short overview of the pipeline structure. For deta
   * splitts the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 
-3. _**Emoticon Detection:**_
+3. _**Emoticons:**_
   * compares every token of a document (Tweet) with an dictionary of positive and negative connoted emoticons
   
-4.  _**Word Detection:**_
+4.  _**DictCompare:**_
   * compares every token of a document (Tweet) twice. Once with an dictionary textfile of positive and once another dictionary textfile of negative connoted words
 
-5.  _**Detection Evaluator:**_
+5.  _**SentiElementsEvaluator:**_
   * checks the number of positive and negative detected elements
    
 6.  _**Printer:**_
