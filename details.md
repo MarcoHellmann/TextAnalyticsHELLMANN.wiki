@@ -1,21 +1,34 @@
-The following page gives an detailled view on "Element Detection" which trys to find posiitive and negative connoted words and emoticons in a given document. Most of the used classes in the pipeline are own applications and tested by junit-tests. 
+The following page gives an detailled view on "Element Detection" which trys to find positive and negative connoted words and emoticons in a given document. Most of the used classes in the pipeline are own applications and tested by junit-tests. Own classes can be found at ----------------. Tests can be found at --------------- and be executed severaly.
 
 ***
 **NewAnnotationPipeline:** 
 
+***Input*** 
+
+* used data come from the official SemEval-2015 task 10 which uses the same data as for SemEval-2013 task 2
+    * it contains 11338 Tweets with 4215 manually assigned as positive, 1798 as negative and 5325 as neutral sentiment     
+    * the [default data](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/tree/master/de.unidue.langtech.teaching.pp.hellmann/src/main/resources/tweets) is the official but differently formated and given in the project files    
+    * the dafault input source is `...src/main/resources/tweets/tweets.txt`  
+  * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_ 
+
+***Used Types:*** 
+* ID: gives the ID of the tweet
+* GoldSentiment: gives the correct sentiment of a tweet which is supposed to be detected
+* DetectedSentiment: gives the sentiment detected by the pipeline
+* PosNegElements: gives a list of positive and negative elements detetced by the pipeline
+* Sentiments: gives the number of counted positive and negative elements detected by the pipeline
+
+***Structure:*** 
+[go to code](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/pipelines/NewAnnotationPipeline.java)
+
 1.  _**Reader:**_ (specially created)
   * reads "Tweets"  from textfile (.txt) into seperated documents  
+    * the source of the textfile is given as input parameter so both can be changed (the parameter is not mandatory)
   * sets all needed annotation types to default
     * sets the goldsentiment to the given value from input textfile (String)
     * sets the detected sentiment to "" (String)
     * sets a list of detected positive and negative elemets to "" (String)
     * sets the number of detected positive and negative elemets to 0 (int)
-  * used data come from the official SemEval-2015 task 10 which uses the same data as for SemEval-2013 task 2
-    * it contains 11338 Tweets with 4215 manually assigned as positive, 1798 as negative and 5325 as neutral sentiment     
-    * the default data is the official but differently formated and given in the project files
-    * the source of the textfile is given as input parameter so both can be changed (the parameter is not mandatory)
-    * the dafault value is _src/main/resources/tweets/tweets.txt_  
-  * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_  
 
 2.  _**Tokenizer:**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
   * splitts the document into tokens
