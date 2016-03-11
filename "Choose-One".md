@@ -11,7 +11,7 @@ The following section gives a short overview of the pipeline structure. In consi
   * sets all needed annotation types to default
   * used data come from the official SemEval-2015 task 10      
 
-2. _**Baseline:**_
+2. _**[Baseline:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Baseline.java)**_
   * ascribe each document (Tweet) the same sentiment
   * the sentiment to ascribe can be defined by the input parameter (not mandatory)
     * so there are more positive than negative Tweets the dafault value is positive 
