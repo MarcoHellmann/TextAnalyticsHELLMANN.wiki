@@ -33,7 +33,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
   * splitts the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 
-3.  _**[Emoticon Detection:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Emoticons.java)**_ (specially created) 
+3.  _**[Emoticons:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Emoticons.java)**_ (specially created) 
   * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted emoticons
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
@@ -43,7 +43,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the dafault value is `src/main/resources/emos/emoticons.txt`
     * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
-4.  _**[Word Detection:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/DictCompare.java)**_ (specially created)
+4.  _**[DictCompare:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/DictCompare.java)**_ (specially created)
   * compares every token of a document (Tweet) twice. Once with an dictionary textfile (.txt) of positive and once another dictionary textfile of negative connoted words
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
@@ -56,7 +56,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the dafault values are `src/main/resources/dict/negative.txt` and `.../dict/positive.txt`
  * the file is not much formated: every element needs to be in a seperate line  
 
-5.  _**[Detection Evaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/SentiElementsEvaluator.java)**_ (specially created)
+5.  _**[SentiElementsEvaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/SentiElementsEvaluator.java)**_ (specially created)
   * checks the number of positive and negative detected elements
     * if number of positive elements < number of negative elements it annotates negative as detected sentiment
     * if number of positive elements > number of negative elements it annotates positve as detected sentiment
