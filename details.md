@@ -1,4 +1,4 @@
-The following page gives an detailled view on "Element Detection" which trys to find positive and negative connoted words and emoticons in a given document. Most of the used classes in the pipeline are own applications and tested by junit-tests. Own classes can be found at ----------------. Tests can be found at --------------- and be executed severaly.
+The following page gives an detailled view on "Element Detection" which trys to find positive and negative connoted words and emoticons in a given document. Most of the used classes in the pipeline are own applications and tested by junit-tests. Own classes can be found at `...src/main/java/de.unidue.langtech.teaching.pp.sentiment`. Tests can be found at `...src/test/java/de.unidue.langtech.teaching.pp.tests` and be executed severaly.
 
 ***
 **NewAnnotationPipeline:** 
