@@ -1,6 +1,6 @@
 This project works on natural language processing (NLP) in particular on the example of the SemEval task 10B ["Sentiment Analysis in Twitter"](http://alt.qcri.org/semeval2015/task10/) by using DKPro (UIMA-Framework).
 
-The following pages present some information on structure and using the applications. On the on hand there is the baseline which describes a very easy way of solving the task. On the other hand "Element Detection" describes a more elaborate idea of analysing Tweets and there covered sentiment. An evaluation and comparison can be found in the [[evaluation]] section.   
+The following pages present some information on structure and using the applications. On the on hand there is the baseline which describes a very easy way of solving the task. On the other hand "Element Detection" describes a more elaborate idea of analysing Tweets and there covered sentiment. To perfom these applications An evaluation and comparison can be found in the [[evaluation]] section.   
 ***
 ##### Task "Message Polarity Classification":  
 * classify whether a tweet is of positive, negative, or neutral sentiment 
@@ -11,7 +11,7 @@ The following pages present some information on structure and using the applicat
 ##### Idea [["Element Detection"]]:
 * count positive and negative elements in a tweet  
 * elements represent positive or negative connoted _words_ and _emoticons_
-* performed by _NewAnnotationPipeline_
+* performed by _NewAnnotationPipeline_ 
 
 ##### Baseline [["Choose One"]]:
 * choose the most commonly appearing sentiment
