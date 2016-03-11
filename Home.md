@@ -1,6 +1,9 @@
-This project works on natural language processing (NLP) in particular on the example of the SemEval task 10B ["Sentiment Analysis in Twitter"](http://alt.qcri.org/semeval2015/task10/) by using DKPro (UIMA-Framework).
+This project works on natural language processing (NLP) in particular on the example of the SemEval task 10B ["Sentiment Analysis in Twitter"](http://alt.qcri.org/semeval2015/task10/) by using DKPro (UIMA-Framework). The following pages present some information on structure and using the applications. 
 
-The following pages present some information on structure and using the applications. On the on hand there is the baseline which describes a very easy way of solving the task. On the other hand "Element Detection" describes a more elaborate idea of analysing Tweets and there covered sentiment. To perfom these applications An evaluation and comparison can be found in the [[evaluation]] section.   
+On the on hand there is the baseline which describes a very easy way of solving the task. On the other hand "Element Detection" describes a more elaborate idea of analysing Tweets and there covered sentiment. To perfom these applications the project must be imported in a Maven compatible IDE (e.g. Eclipse for Java Developers) but all necessary files are contained in the project itself. An evaluation and comparison can be found in the [[evaluation]] section.
+
+Executable applications are the AnnotationPipeline and the NewAnnotationPipeline wich can be found at `...src/main.java/de.unidue.lantech.teaching.pp.pipelines`   
+
 ***
 ##### Task "Message Polarity Classification":  
 * classify whether a tweet is of positive, negative, or neutral sentiment 
