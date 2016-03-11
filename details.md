@@ -86,4 +86,4 @@ The following page gives an detailled view on "Element Detection" which trys to 
 ***
 **Output:**
 * the consol gives the status of the programm and the scoring
-* the printed textfile gives detailed information on every processed document (Tweet) please refer _6. Printer_
+* the printed textfile gives detailed information on every processed document (Tweet), please refer _6. Printer_
