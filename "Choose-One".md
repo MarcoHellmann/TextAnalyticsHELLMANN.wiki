@@ -26,4 +26,4 @@ The following section gives a short overview of the pipeline structure. In consi
 ***
 **Output:**
 * the consol gives the status of the programm and the scoring
-* the printed textfile gives detailed information on every processed document (Tweet)
+* the printed textfile gives detailed information on every processed document (Tweet) please refer _6. Printer_
