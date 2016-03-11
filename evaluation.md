@@ -1,4 +1,4 @@
-The following table compares the Baseline, the Element Detection with and without the Emoticon Detection and the best result from the official SemEval 2015 based on the dafault value given in the project. 
+The following table compares the Baseline, the Element Detection with and without the Emoticon Detection and the best result from the official SemEval 2015 based on the dafault value given in the project. The scoring is based on the positive and negative [recall](https://en.wikipedia.org/wiki/Precision_and_recall#Recall) and [precision](https://en.wikipedia.org/wiki/Precision_and_recall#Precision) which are used to calculate test's accuracy [F1 measures](https://en.wikipedia.org/wiki/Precision_and_recall#F-measure) 
 
 ***
 
