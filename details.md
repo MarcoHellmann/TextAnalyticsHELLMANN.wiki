@@ -18,10 +18,9 @@ The following page gives an detailled view on "Element Detection" which trys to 
 * PosNegElements: gives a list of positive and negative elements detetced by the pipeline
 * Sentiments: gives the number of counted positive and negative elements detected by the pipeline
 
-***Structure:*** 
-[go to code](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/pipelines/NewAnnotationPipeline.java)
+***[Structure:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/pipelines/NewAnnotationPipeline.java)*** 
 
-1.  _**Reader:**_ (specially created)
+1.  _**[Reader:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Reader.java)**_ (specially created)
   * reads "Tweets"  from textfile (.txt) into seperated documents  
     * the source of the textfile is given as input parameter so both can be changed (the parameter is not mandatory)
   * sets all needed annotation types to default
@@ -30,11 +29,11 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * sets a list of detected positive and negative elemets to "" (String)
     * sets the number of detected positive and negative elemets to 0 (int)
 
-2.  _**Tokenizer:**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
+2.  _**[Tokenizer:](https://zoidberg.ukp.informatik.tu-darmstadt.de/jenkins/job/DKPro%20Core%20Documentation%20%28GitHub%29/de.tudarmstadt.ukp.dkpro.core$de.tudarmstadt.ukp.dkpro.core.doc-asl/doclinks/3/#engine-ArktweetTokenizer)**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
   * splitts the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 
-3.  _**Emoticon Detection:**_ (specially created) 
+3.  _**[Emoticon Detection:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Emoticons.java)**_ (specially created) 
   * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted emoticons
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
@@ -44,7 +43,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the dafault value is _src/main/resources/emos/emoticons.txt_
     * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
-4.  _**Word Detection:**_ (specially created)
+4.  _**[Word Detection:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/DictCompare.java)**_ (specially created)
   * compares every token of a document (Tweet) twice. Once with an dictionary textfile (.txt) of positive and once another dictionary textfile of negative connoted words
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
@@ -57,13 +56,13 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the dafault values are _src/main/resources/dict/negative.txt_ and _.../dict/positive.txt_
  * the file is not much formated: every element needs to be in a seperate line  
 
-5.  _**Detection Evaluator:**_ (specially created)
+5.  _**[Detection Evaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/SentiElementsEvaluator.java)**_ (specially created)
   * checks the number of positive and negative detected elements
     * if number of positive elements < number of negative elements it annotates negative as detected sentiment
     * if number of positive elements > number of negative elements it annotates positve as detected sentiment
     * if number of positive elements == number of negative elements it annotates neutral as detected sentiment
    
-6.  _**Printer:**_ (specially created)
+6.  _**[Printer:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Printer.java)**_ (specially created)
   * prints the results of the Word Detection, the Emoticon Detection and its evaluation in a textfile (.txt)
     * gives out the ID and the coverd document text
     * gives out the number of detected negative elements and a list of these
@@ -71,7 +70,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * gives out the goldsentiment and the detetcted sentiment
   * the outputfile can be found at _src/main/resources/output/outputElementDetection.txt_ 
 
-7.  _**PipelineEvaluator:**_ (specially created)
+7.  _**[PipelineEvaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/PipelineEvaluator.java)**_ (specially created)
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring
   * the evaluation is given in the console
     * given are the scores for the positive/negative [recall](https://en.wikipedia.org/wiki/Precision_and_recall#Recall) and [precision](https://en.wikipedia.org/wiki/Precision_and_recall#Precision)
