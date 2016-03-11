@@ -14,4 +14,4 @@ The following table compares the Baseline, the Element Detection with and withou
 
 As can be seen in the table the NewAnnotationPipeline perfomes much better than the simple baseline. The best results (56.46) are achieved by a combination of the DictCompare.class and the Emoticons.class even though the latter only improves the result by 02.13. Furthermore the official SemEval result is another 08.38 points higher.
 
-Another finding is the fact that the "Element Detection" works better on positive than negative sentiments. This is interesting since the dictionary contains more negative than positive words so the rsults were expected conversely.
+Another finding is the fact that the "Element Detection" works better on positive than negative sentiments. This is interesting since the dictionary contains more negative than positive words so the results were expected conversely.
