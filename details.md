@@ -3,7 +3,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
 ***
 **NewAnnotationPipeline:** 
 
-***Input*** 
+***Input Data (Tweets)*** 
 
 * used data come from the official SemEval-2015 task 10 which uses the same data as for SemEval-2013 task 2
     * it contains 11338 Tweets with 4215 manually assigned as positive, 1798 as negative and 5325 as neutral sentiment     
@@ -12,7 +12,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
   * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_ 
 
 ***Used Types:*** 
-* ID: gives the ID of the tweet
+* ID: gives the ID of the Tweet
 * GoldSentiment: gives the correct sentiment of a tweet which is supposed to be detected
 * DetectedSentiment: gives the sentiment detected by the pipeline
 * PosNegElements: gives a list of positive and negative elements detetced by the pipeline
@@ -40,7 +40,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
   * this used dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
     * the file is given in the project folder and contains 41 positive connoted and 37 negative connoted elements
     * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
-    * the dafault value is `src/main/resources/emos/emoticons.txt`
+    * the dafault value is `...src/main/resources/emos/emoticons.txt`
     * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
 4.  _**[DictCompare:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/DictCompare.java)**_ (specially created)
@@ -53,7 +53,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
       * the first parameter gives the negative dictionary 
       * the second parameter gives the positive dictionary
-    * the dafault values are `src/main/resources/dict/negative.txt` and `.../dict/positive.txt`
+    * the dafault values are `...src/main/resources/dict/negative.txt` and `.../dict/positive.txt`
  * the file is not much formated: every element needs to be in a seperate line  
 
 5.  _**[SentiElementsEvaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/SentiElementsEvaluator.java)**_ (specially created)
@@ -68,7 +68,7 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * gives out the number of detected negative elements and a list of these
     * gives out the number of detected positive elements and a list of these
     * gives out the goldsentiment and the detetcted sentiment
-  * the outputfile can be found at `src/main/resources/output/outputElementDetection.txt` 
+  * the outputfile can be found at `...src/main/resources/output/outputElementDetection.txt` 
 
 7.  _**[PipelineEvaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/PipelineEvaluator.java)**_ (specially created)
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring
