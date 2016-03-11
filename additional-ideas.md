@@ -21,3 +21,5 @@ So it is not guaranteed that a scaling or weighting of the detected elements imp
 
 ***
 So there is no dictionary of negations it must be created manually. Because of this it seems also appropriate to use a lemmatizer, allowing to find more negations even with a smaler dictionary.
+
+A lemmatizer could also improve the detection of the positive and negative elements. In this project it was not used yet since it caused some errors.
