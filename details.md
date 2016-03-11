@@ -3,13 +3,22 @@ The following page gives an detailled view on "Element Detection" which trys to 
 ***
 **NewAnnotationPipeline:** 
 
-***Input Data (Tweets)*** 
+***Input Data*** 
 
-* used data come from the official SemEval-2015 task 10 which uses the same data as for SemEval-2013 task 2
-    * it contains 11338 Tweets with 4215 manually assigned as positive, 1798 as negative and 5325 as neutral sentiment     
-    * the [default data](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/tree/master/de.unidue.langtech.teaching.pp.hellmann/src/main/resources/tweets) is the official but differently formated and given in the project files    
-    * the dafault input source is `...src/main/resources/tweets/tweets.txt`  
-  * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_ 
+* **Tweets:** used data come from the official SemEval-2015 task 10 which uses the same data as for SemEval-2013 task 2
+  * it contains 11338 Tweets with 4215 assigned as positive, 1798 as negative and 5325 as neutral sentiment     
+  * the [default data](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/tree/master/de.unidue.langtech.teaching.pp.hellmann/src/main/resources/tweets) is the official but differently formated and given in the project files    
+
+* **emoticon dictionary:** this dictionary contains positive and negative connoted emoticons for the Emoticons.class  
+  * it is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
+  * the file is given in the project folder and contains 41 positive connoted and 37 negative connoted elements
+
+* **positive and negative dictionaries:** this dictionaries contain positive respectively negative connoted words for the DictCompare.class   
+  * this dictionary files are combinations of existing dictionaries ([AFINN](http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010), [NRC](http://saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm), [SentiWords](https://hlt-nlp.fbk.eu/technologies/sentiwords)) with some handmade modifications  
+  * the files are given in the project folder and contain 4783 negative connoted and 2004 positive connoted elements
+      * the elemets are unigrams only und not rated
+
+
 
 ***Used Types:*** 
 * ID: gives the ID of the Tweet
@@ -23,6 +32,8 @@ The following page gives an detailled view on "Element Detection" which trys to 
 1.  _**[Reader:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Reader.java)**_ (specially created)
   * reads "Tweets"  from textfile (.txt) into seperated documents  
     * the source of the textfile is given as input parameter so both can be changed (the parameter is not mandatory)
+    * the dafault input source is `...src/main/resources/tweets/tweets.txt`  
+    * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_ 
   * sets all needed annotation types to default
     * sets the goldsentiment to the given value from input textfile (String)
     * sets the detected sentiment to "" (String)
@@ -37,24 +48,19 @@ The following page gives an detailled view on "Element Detection" which trys to 
   * compares every token of a document (Tweet) with an dictionary textfile (.txt) of positive and negative connoted emoticons
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
-  * this used dictionary is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
-    * the file is given in the project folder and contains 41 positive connoted and 37 negative connoted elements
     * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
-    * the dafault value is `...src/main/resources/emos/emoticons.txt`
-    * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
+      * the dafault value is `...src/main/resources/emos/emoticons.txt`
+      * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
 4.  _**[DictCompare:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/DictCompare.java)**_ (specially created)
   * compares every token of a document (Tweet) twice. Once with an dictionary textfile (.txt) of positive and once another dictionary textfile of negative connoted words
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
-  * this dictionary is a combination of existing dictionaries ([AFINN](http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010), [NRC](http://saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm), [SentiWords](https://hlt-nlp.fbk.eu/technologies/sentiwords)) with some handmade modifications  
-    * the files are given in the project folder and contain 4783 negative connoted and 2004 positive connoted elements
-      * the elemets are unigrams only und not rated
-    * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
-      * the first parameter gives the negative dictionary 
-      * the second parameter gives the positive dictionary
+  * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
+    * the first parameter gives the negative dictionary 
+    * the second parameter gives the positive dictionary
     * the dafault values are `...src/main/resources/dict/negative.txt` and `.../dict/positive.txt`
- * the file is not much formated: every element needs to be in a seperate line  
+    * the files are not much formated: every element needs to be in a seperate line  
 
 5.  _**[SentiElementsEvaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/SentiElementsEvaluator.java)**_ (specially created)
   * checks the number of positive and negative detected elements
