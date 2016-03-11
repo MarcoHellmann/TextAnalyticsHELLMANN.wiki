@@ -1,4 +1,4 @@
-The idea of this pipeline is to ascribe each document (Tweet) the same sentiment. 
+The idea of this pipeline is to ascribe each document (Tweet) the same sentiment. To get the best result choose the most occuring sentiment. 
 
 The **"Choose One"** is executed by the **AnnotationPipeline** found at `../src/main/java/de.unidue.langtech.teaching.pp.pipelines`.
 
@@ -20,8 +20,7 @@ The following section gives a short overview of the pipeline structure. In consi
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring   
 
 4.  _**Printer:**_
-  * prints the results of the Word Detection, the Emoticon Detection and its evaluation in a textfile
-  
+  * prints the results of the Word Detection, the Emoticon Detection and its evaluation in a textfile 
 
  
 ***
