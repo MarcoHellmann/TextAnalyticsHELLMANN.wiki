@@ -18,5 +18,5 @@ Executable applications are the _AnnotationPipeline_ and the _NewAnnotationPipel
 
 ##### Baseline [["Choose One"]]:
 * choose the most commonly appearing sentiment
-* (sentiment must be positive or negative because of the official scoring)
+* (chosen sentiment must be positive or negative because of the official scoring)
 * performed by _AnnotationPipeline_
