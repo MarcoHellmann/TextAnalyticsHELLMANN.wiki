@@ -12,7 +12,7 @@ The following section gives a short overview of the pipeline structure. For deta
   * used data come from the official SemEval-2015 task 10      
 
 2. _**Tokenizer:**_
-  * splitts the document into tokens
+  * splits the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 
 3. _**Emoticons:**_
