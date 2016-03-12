@@ -12,6 +12,6 @@ The following table compares the Baseline, the Element Detection with and withou
 | F1_Negative | 00.00 |47.06|48.64|n/a|
 | Score | 27.01 |54.33|**56.46**|**64.84**|
 
-As can be seen in the table the NewAnnotationPipeline perfomes much better than the simple Baseline. The best results (56.46) are achieved by a combination of the DictCompare.class and the Emoticons.class even though the latter only improves the result by 02.13. Furthermore the official SemEval result is another 08.38 points higher.
+As can be seen in the table the NewAnnotationPipeline perfomes much better than the simple Baseline. The best results (56.46) are achieved by a combination of the DictCompare.class and the Emoticons.class even though the latter only improves the result by 02.13. Furthermore the official SemEval result is another 08.38 points higher so "Element Detection" needs further improvements.
 
 Another finding is the fact that the "Element Detection" works better on positive than negative sentiments. This is interesting since the dictionary contains more negative than positive words so the results were expected conversely.
