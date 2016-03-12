@@ -61,7 +61,7 @@ The following page gives an detailled view on **"Element Detection"** which trys
     * the first parameter gives the negative dictionary 
     * the second parameter gives the positive dictionary
     * the dafault values are `...src/main/resources/dict/negative.txt` and `.../dict/positive.txt`
-    * the files are not much formated: every element needs to be in a seperate line  
+    * the files are not much formated: every element needs to be in a seperate line (allowed are unigrams only) 
 
 5.  _**[SentiElementsEvaluator:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/SentiElementsEvaluator.java)**_ (specially created)
   * checks the number of positive and negative detected elements
