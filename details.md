@@ -32,7 +32,7 @@ The following page gives an detailled view on **"Element Detection"** which trys
 
 1.  _**[Reader:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Reader.java)**_ (specially created)
   * reads "Tweets"  from text file (.txt) into seperated documents  
-    * the source of the text file is given as input parameter so both can be changed (the parameter is not mandatory)
+    * the source of the text file is given as input parameter so it can be changed (the parameter is not mandatory)
     * the dafault input source is `...src/main/resources/tweets/tweets.txt`  
     * the file must be correctly formated: _\<ID>\<TAB>\<GoldSentiment>\<TAB>\<DocumentText(Tweet)>_ 
   * sets all needed annotation types to default
@@ -49,7 +49,7 @@ The following page gives an detailled view on **"Element Detection"** which trys
   * compares every token of a document (Tweet) with an dictionary text file (.txt) of positive and negative connoted emoticons
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
-    * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
+    * the source of the dictionary is given as input parameter so it can be changed (the parameter is not mandatory)
       * the dafault value is `...src/main/resources/emos/emoticons.txt`
       * the file must be correctly formated: _\<emoticon>\<TAB>\<connoted sentiment>_  
 
@@ -57,7 +57,7 @@ The following page gives an detailled view on **"Element Detection"** which trys
   * compares every token of a document (Tweet) twice. Once with an dictionary text file (.txt) of positive and once another dictionary text file of negative connoted words
   * counts and annotates the number of detected positive and negative elements
   * annotates the detected elemets so they can be read out 
-  * the source of the dictionary is given as input parameter so both can be changed (the parameter is not mandatory)
+  * the source of the dictionary is given as input parameter so it can be changed (the parameter is not mandatory)
     * the first parameter gives the negative dictionary 
     * the second parameter gives the positive dictionary
     * the dafault values are `...src/main/resources/dict/negative.txt` and `.../dict/positive.txt`
