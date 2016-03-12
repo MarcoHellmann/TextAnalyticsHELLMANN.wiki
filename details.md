@@ -42,7 +42,7 @@ The following page gives an detailled view on **"Element Detection"** which trys
     * sets the number of detected positive and negative elemets to 0 (int)
 
 2.  _**[Tokenizer:](https://zoidberg.ukp.informatik.tu-darmstadt.de/jenkins/job/DKPro%20Core%20Documentation%20%28GitHub%29/de.tudarmstadt.ukp.dkpro.core$de.tudarmstadt.ukp.dkpro.core.doc-asl/doclinks/3/#engine-ArktweetTokenizer)**_ (_ArktweetTokenizer_ from tu-darmstadt arktools)
-  * splitts the document into tokens
+  * splits the document into tokens
   * detects emoticons like :-) or :( as seperated tokens
 
 3.  _**[Emoticons:](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/blob/master/de.unidue.langtech.teaching.pp.hellmann/src/main/java/de/unidue/langtech/teaching/pp/sentiment/Emoticons.java)**_ (specially created) 
