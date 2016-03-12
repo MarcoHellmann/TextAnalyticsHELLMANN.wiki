@@ -35,3 +35,4 @@ The following section gives a short overview of the pipeline structure. For deta
 **Output:**
 * the consol gives the status of the programm (ID of processed documents) and the scoring, please refer to [[evaluation]]
 * the printed textfile gives detailed information on every processed document (Tweet), please refer to _6. Printer_
+* the outputfile can be found at `...src/main/resources/output/outputElementDetection.txt`
