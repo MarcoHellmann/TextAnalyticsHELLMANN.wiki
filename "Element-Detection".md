@@ -16,10 +16,10 @@ The following section gives a short overview of the pipeline structure. For deta
   * detects emoticons like :-) or :( as seperated tokens
 
 3. _**Emoticons:**_
-  * compares every token of a document (Tweet) with an dictionary of positive and negative connoted emoticons
+  * compares every token of a document (Tweet) with an dictionary containing positive and negative connoted emoticons
   
 4.  _**DictCompare:**_
-  * compares every token of a document (Tweet) twice. Once with an dictionary (text file) containing positive and once with another dictionary containing negative connoted words
+  * compares every token of a document (Tweet) twice. Once with an dictionary containing positive and once with another dictionary containing negative connoted words
 
 5.  _**SentiElementsEvaluator:**_
   * checks the number of positive and negative detected elements
