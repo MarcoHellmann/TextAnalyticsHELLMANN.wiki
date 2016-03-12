@@ -17,13 +17,14 @@ The following section gives a short overview of the pipeline structure. In consi
     * so there are more positive than negative Tweets the dafault value is positive 
 
 3.  _**PipelineEvaluator:**_
-  * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring   
+  * evaluates the Baseline (AnnotationPipline) according to the official SemEval scoring   
 
 4.  _**Printer:**_
-  * prints the results of the Word Detection, the Emoticon Detection and its evaluation in a textfile 
+  * prints the results of the Baseline and its evaluation in a textfile
+  * 
 
  
 ***
 **Output:**
 * the consol gives the status of the programm and the scoring
-* the printed textfile gives detailed information on every processed document (Tweet), please refer _6. Printer_
+* the printed textfile gives detailed information on every processed document (Tweet), please refer _4. Printer_
