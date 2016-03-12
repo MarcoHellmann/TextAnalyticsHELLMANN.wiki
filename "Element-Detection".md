@@ -19,14 +19,14 @@ The following section gives a short overview of the pipeline structure. For deta
   * compares every token of a document (Tweet) with an dictionary of positive and negative connoted emoticons
   
 4.  _**DictCompare:**_
-  * compares every token of a document (Tweet) twice. Once with an dictionary textfile of positive and once another dictionary textfile of negative connoted words
+  * compares every token of a document (Tweet) twice. Once with an dictionary (text file) of positive and once another dictionary textfile of negative connoted words
 
 5.  _**SentiElementsEvaluator:**_
   * checks the number of positive and negative detected elements
   * annotates the relevant sentiment
    
 6.  _**Printer:**_
-  * prints the results of the word detection, the emoticon detection and its evaluation in a textfile
+  * prints the results of the word detection, the emoticon detection and its evaluation in a text file
   
 7.  _**PipelineEvaluator:**_
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring
@@ -34,5 +34,5 @@ The following section gives a short overview of the pipeline structure. For deta
 ***
 **Output:**
 * the consol gives the status of the programm (ID of processed documents) and the scoring, please refer to [[evaluation]]
-* the printed textfile gives detailed information on every processed document (Tweet), please refer to _6. Printer_
-* the outputfile can be found at `...src/main/resources/output/outputElementDetection.txt`
+* the printed text file gives detailed information on every processed document (Tweet), please refer to _6. Printer_
+* the output file can be found at `...src/main/resources/output/outputElementDetection.txt`
