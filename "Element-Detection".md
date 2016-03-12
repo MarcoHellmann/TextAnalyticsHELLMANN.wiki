@@ -19,7 +19,7 @@ The following section gives a short overview of the pipeline structure. For deta
   * compares every token of a document (Tweet) with an dictionary of positive and negative connoted emoticons
   
 4.  _**DictCompare:**_
-  * compares every token of a document (Tweet) twice. Once with an dictionary (text file) of positive and once another dictionary textfile of negative connoted words
+  * compares every token of a document (Tweet) twice. Once with an dictionary (text file) containing positive and once with another dictionary containing negative connoted words
 
 5.  _**SentiElementsEvaluator:**_
   * checks the number of positive and negative detected elements
