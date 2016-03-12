@@ -17,7 +17,7 @@ The following page gives an detailled view on **"Element Detection"** which trys
 * **positive and negative dictionaries:** this dictionaries contain positive respectively negative connoted words for the DictCompare.class   
   * this dictionary files are combinations of existing dictionaries ([AFINN](http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010), [NRC](http://saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm), [SentiWords](https://hlt-nlp.fbk.eu/technologies/sentiwords)) with some handmade modifications  
   * the files are given in the project folder and contain 4783 negative connoted and 2004 positive connoted elements
-      * the elemets are unigrams only und not rated
+      * the elemets are unigrams only and not rated
 
 
 
