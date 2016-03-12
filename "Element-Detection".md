@@ -23,6 +23,7 @@ The following section gives a short overview of the pipeline structure. For deta
 
 5.  _**SentiElementsEvaluator:**_
   * checks the number of positive and negative detected elements
+  * annotates the relevant sentiment
    
 6.  _**Printer:**_
   * prints the results of the word detection, the emoticon detection and its evaluation in a textfile
