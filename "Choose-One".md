@@ -2,7 +2,7 @@ The idea of this pipeline is to ascribe each document (Tweet) the same sentiment
 
 The **"Choose One"** is executed by the **AnnotationPipeline** found at `../src/main/java/de.unidue.langtech.teaching.pp.pipelines`.
 
-The following section gives a short overview of the pipeline structure. In consideration of the simplicity of this idea no detailed information are needed. For detailled information on the Reader, PipelineEvaluator or Printer look at the [[details]] section of "Element Detection" since they are the same classes. 
+The following section gives a short overview of the pipeline structure. In consideration of the simplicity of this idea no detailed information is needed. For detailled information on the Reader, PipelineEvaluator or Printer look at the [[details]] section of "Element Detection" since they are the same classes. 
 ***
 **NewAnnotationPipeline:**
    
