@@ -21,10 +21,10 @@ The following section gives a short overview of the pipeline structure. In consi
 
 4.  _**Printer:**_
   * prints the results of the Baseline and its evaluation in a textfile
-  * 
+  * the outputfile can be found at `...src/main/resources/output/outputBaseline.txt` 
 
  
 ***
 **Output:**
-* the consol gives the status of the programm and the scoring
+* the consol gives the status of the programm (ID of processed documents) and the scoring
 * the printed textfile gives detailed information on every processed document (Tweet), please refer _4. Printer_
