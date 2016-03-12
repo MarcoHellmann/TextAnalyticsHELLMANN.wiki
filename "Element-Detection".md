@@ -25,7 +25,7 @@ The following section gives a short overview of the pipeline structure. For deta
   * checks the number of positive and negative detected elements
    
 6.  _**Printer:**_
-  * prints the results of the Word Detection, the Emoticon Detection and its evaluation in a textfile
+  * prints the results of the word detection, the emoticon detection and its evaluation in a textfile
   
 7.  _**PipelineEvaluator:**_
   * evaluates the Element Detection (NewAnnotationPipline) according to the official SemEval scoring
