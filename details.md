@@ -8,7 +8,7 @@ The following page gives an detailled view on **"Element Detection"** which trys
 * **Tweets:** used data come from the official SemEval-2015 task 10 which uses the same data as for SemEval-2013 task 2
   * it contains 11338 Tweets with 4215 assigned as positive, 1798 as negative and 5325 as neutral sentiment     
   * the [default data](https://github.com/MarcoHellmann/TextAnalyticsHELLMANN/tree/master/de.unidue.langtech.teaching.pp.hellmann/src/main/resources/tweets) is the official but differently formated and given in the project files
-  * a description on the format and the source can be found below at _1. Reader_     
+  * a description on format and source can be found below at _1. Reader_     
 
 * **emoticon dictionary:** this dictionary contains positive and negative connoted emoticons for the Emoticons.class  
   * it is handmade refering to [wikipedia](https://de.wikipedia.org/wiki/Emoticon#Funktion_von_Emoticons)
