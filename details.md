@@ -82,8 +82,3 @@ The following page gives an detailled view on "Element Detection" which trys to 
     * given are the scores for the positive/negative [recall](https://en.wikipedia.org/wiki/Precision_and_recall#Recall) and [precision](https://en.wikipedia.org/wiki/Precision_and_recall#Precision)
     * given are also the [F1 measures](https://en.wikipedia.org/wiki/Precision_and_recall#F-measure)
     * finaly the official score is given
-
-***
-**Output:**
-* the consol gives the status of the programm and the scoring
-* the printed textfile gives detailed information on every processed document (Tweet), please refer _6. Printer_
